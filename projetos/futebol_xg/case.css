@@ -7,4 +7,4 @@
 .case-page caption { text-align: left; margin-bottom: 1em; }
 .case-page td { font-variant-numeric: tabular-nums; }
 .case-page th[scope="row"] { font-weight: 600; }
-.case-page .table-wrapper:focus-visible { outline: 2px solid #0069a8; outline-offset: 4px; }
+.case-page .table-wrapper:focus-visible { outline: 2px solid var(--petroleo); outline-offset: 4px; }
