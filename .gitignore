@@ -12,3 +12,6 @@ __pycache__/
 # Power BI Project: cache e configurações locais
 **/.pbi/localSettings.json
 **/.pbi/cache.abf
+
+# Cache local do impeccable
+.impeccable/
