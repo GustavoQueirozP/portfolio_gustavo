@@ -82,6 +82,7 @@ ul.chips li { padding: 0; background: var(--petroleo-suave); color: var(--petrol
 #contato .actions { margin-top: 1.5em; }
 #contato .button.primary { text-transform: none; letter-spacing: 0.02em; font-size: 14px; }
 #contato .contato-fechamento h3 { margin-top: 0; }
+#sobre p, #experiencia p, #experiencia ul { max-width: 72ch; }
 #footer .copyright { font-size: 0.85em; color: var(--texto-mudo); }
 #footer .copyright a { color: var(--texto-mudo); }
 #footer .credito { font-size: 0.9em; }
